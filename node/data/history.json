@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1764073638245,
+    "DrugA_Potency": "0.9",
+    "DrugB_Potency": "0.8",
+    "DrugA_Toxicity": "0.7",
+    "DrugB_Toxicity": "0.6",
+    "Combined_Enzyme_Effect": "0.8",
+    "Shared_Target": "1",
+    "result": "⚠️ Harmful Interaction Detected!",
+    "timestamp": "2025-11-25T12:27:18.245Z"
+  }
+]
